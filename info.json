@@ -1,0 +1,9 @@
+{
+	"Id": "DerailValleyBetterChaseCamera",
+	"Version": "1.0.0",
+	"DisplayName": "Better Chase Camera",
+	"Author": "Jared Williams",
+	"EntryMethod": "DerailValleyBetterChaseCamera.Main.Load",
+	"ManagerVersion": "0.32.4",
+	"Repository": "https://raw.githubusercontent.com/imagitama/derail-valley-remember-3rd-person/main/repository.json"
+}
